@@ -1,0 +1,12 @@
+{
+  "rules": {
+    "rllt": {
+      "rooms": {
+        "$code": {
+          ".read": "$code.matches(/^[A-Z2-9]{5}$/)",
+          ".write": "$code.matches(/^[A-Z2-9]{5}$/)"
+        }
+      }
+    }
+  }
+}
